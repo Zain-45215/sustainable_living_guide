@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "551293523397",
+    "project_id": "living-guide-5a2fa",
+    "storage_bucket": "living-guide-5a2fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551293523397:android:49ca35f2092f99534fa7ac",
+        "android_client_info": {
+          "package_name": "com.example.sustainable_living_guide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWH_dAUBvlpasUU4GW-tIWYcPMiJzJVpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
